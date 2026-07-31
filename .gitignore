@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+venv/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Playwright Browser Profile
+mp_profile/
+
+# Exported Data
+data/articles/
+data/urls/all_articles.json
+data/progress/export_progress.json
+data/progress/failed_articles.json
+
+# Logs
+logs/*.log
+
+# Local Config
+config/config.py
